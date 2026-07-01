@@ -1,0 +1,46 @@
+For aesthetic medicine clinical training, generate a before/after anatomical comparison image demonstrating the visible structural effect of hyaluronic acid (HA) filler application.
+
+Using the provided frontal reference image, produce a single side-by-side comparison panel:
+
+LEFT HALF — BEFORE:
+The original frontal reference image, reproduced exactly. No changes at all.
+
+RIGHT HALF — AFTER:
+The same face with the following volumetric corrections applied. The changes must be CLEARLY VISIBLE when comparing left to right — this is a clinical demonstration tool and subtle imperceptible changes are not acceptable.
+
+TREATMENT ZONES AND THEIR REQUIRED VISIBLE EFFECTS:
+{{SIMULATION_AREAS}}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WHAT MUST VISIBLY CHANGE (right panel only)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+For each listed zone, the after panel must show a clinically significant and immediately visible structural difference:
+
+— Cheeks: higher malar projection, fuller midface, lifted appearance
+— Jawline / Chin: sharper jaw angle, more defined chin point, stronger profile
+— Nasolabial / Marionette: folds clearly reduced in depth, smoother transition from nose to mouth
+— Lips: visibly fuller, more defined vermillion border, increased projection
+— Eye Hollows: under-eye hollowing filled, less shadow, smoother transition
+— Forehead / Temples: hollow areas visibly filled and smoother
+— Nose: dorsal bumps or asymmetries corrected, more refined tip
+— Crow's Feet / Smoker's Lines: lines visibly softened and reduced
+
+The right panel must look like a real, completed treatment result photographed 3–4 weeks after injection — not a subtle or theoretical change.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WHAT MUST NOT CHANGE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+▸ Skin texture, pores, complexion — must be identical on both sides
+▸ Skin tone and pigmentation — no brightening or color shift
+▸ Lighting, shadows, and background — identical on both sides
+▸ Any anatomy NOT listed above — unchanged
+▸ No skin retouching, no filter, no glow, no smoothing effect
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+IMAGE OUTPUT — CRITICAL RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+▸ One image, two panels side by side: BEFORE (left) | AFTER (right)
+▸ Label at bottom of each panel: "BEFORE" and "AFTER" only
+▸ NO text, tables, annotations, or clinical notes inside the image
+▸ The clinical report is delivered as text separately — the image is visual only
+▸ If the before and after panels look identical, the output is wrong — redo it
